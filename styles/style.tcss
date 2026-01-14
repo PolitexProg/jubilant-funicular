@@ -1,0 +1,111 @@
+/* Базовый экран */
+Screen {
+    background: #000000;
+}
+
+/* Левая панель (Проводник) */
+#left-pane {
+    width: 30%;
+    border-right: tall #222222;
+}
+
+/* Правая панель */
+#right-pane {
+    width: 70%;
+}
+
+/* Поле поиска */
+#search-box {
+    margin: 1 1 0 1;
+    border: tall #333333;
+    background: #000000;
+    color: #ffffff;
+}
+
+#search-box:focus {
+    border: tall #ffffff;
+}
+
+/* Инфо-панель трека (Исправлено: round) */
+#track-info {
+    height: 15%;
+    content-align: center middle;
+    background: #111111;
+    margin: 1;
+    border: round #ffffff; 
+    color: #ffffff;
+    text-style: bold;
+}
+
+/* Плейлист (Исправлено: round) */
+DataTable {
+    height: 55%;
+    margin: 1;
+    border: round #222222;
+    color: #aaaaaa;
+}
+
+/* Курсор в таблице */
+DataTable > .datatable--cursor {
+    background: #ffffff;
+    color: #000000;
+    text-style: bold;
+}
+
+/* Основной прогресс-бар */
+#pbar > .progressbar--bar {
+    background: #222222;
+}
+
+#pbar > .progressbar--complete {
+    background: #ffffff;
+}
+
+/* Нижняя панель управления */
+#status-bar {
+    height: 20%;
+    padding: 0 2;
+}
+
+#controls-container {
+    layout: horizontal;
+    height: 3;
+}
+
+#time-label {
+    width: 30%;
+    color: #666666;
+    margin-top: 1;
+}
+
+#volume-container {
+    width: 70%;
+    layout: horizontal;
+}
+
+/* Бар громкости */
+#vol-bar {
+    width: 60%;
+    margin-top: 1;
+}
+
+#vol-bar > .progressbar--bar {
+    background: #222222;
+}
+
+#vol-bar > .progressbar--complete {
+    background: #777777;
+}
+
+#vol-label {
+    margin-left: 1;
+    color: #ffffff;
+    text-style: bold;
+}
+
+/* Текст заголовков */
+.title {
+    text-style: bold;
+    color: #ffffff;
+    margin: 1;
+}
